@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <title>Weather app</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header>
+    <img src="assets/images/logo.svg">
+    <div class="header_right">
+      <button class="units_button">
+        <img src="assets/images/icon-units.svg">
+        <span>Units</span>
+        <img src="assets/images/icon-dropdown.svg">
+      </button>
+      <div class="units_menu" hidden>
+        <button type="button" id="imperial">Imperial (°F, mph, in)</button>
+        <button type="button" id="metric" class="selected">Metric (°C, kmph, mm)</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <div class="top_part">
+      <h1>How's the sky looking today?</h1>
+      <div class="search_menu">
+        <div class="search_box">
+          <input type="text" id="search_bar" placeholder="Search for a place...">
+          <img src="assets/images/icon-search.svg" id="search_icon">
+        </div>
+        <button type="submit" id="search">Search</button>
+      </div>
+    </div>
+
+    <div class="main_content">
+      <div class="left_side">
+        <div class="today_forecast">
+          <img class="bg_today" src="assets/images/bg-today-large.svg">
+          <div class="today_forecast_data">
+            <div class="place_date">
+              <h1 class="place">Berlin, Germany</h1><br>
+              <h2 class="date">Tuesday, Aug 5, 2025</h2>
+            </div>
+            <div class="weather_today">
+              <img class="sun" src="assets/images/icon-sunny.webp">
+              <h3 class="temperature">20°</h3>
+            </div>
+          </div>
+        </div>
+        <div class="parameters">
+          <div class="para">
+            <p class="para_head">Feels Like</p><br>
+            <p class="para_data">-</p>
+          </div>
+
+          <div class="para">
+            <p class="para_head">Humidity</p><br>
+            <p class="para_data">-</p>
+          </div>
+
+          <div class="para">
+            <p class="para_head">Wind</p><br>
+            <p class="para_data">-</p>
+          </div>
+
+          <div class="para">
+            <p class="para_head">Precipitation</p><br>
+            <p class="para_data">-</p>
+          </div>
+        </div>
+
+
+
+        <h4>Daily forecast</h4>
+        <div class="daily_forecast">
+
+
+
+          <div class="days" id="day1">
+            <p class="day"></p><br>
+            <img class="day_icon">
+
+            <div class="day_temp">
+              <span class="max_temp"></span>
+              <span class="min_temp"></span>
+            </div>
+          </div>
+
+          <div class="days" id="day2">
+            <p class="day"></p><br>
+            <img class="day_icon">
+
+            <div class="day_temp">
+              <span class="max_temp"></span>
+              <span class="min_temp"></span>
+            </div>
+          </div>
+
+          <div class="days" id="day3">
+            <p class="day"></p><br>
+            <img class="day_icon">
+
+            <div class="day_temp">
+              <span class="max_temp"></span>
+              <span class="min_temp"></span>
+            </div>
+          </div>
+
+          <div class="days" id="day4">
+            <p class="day"></p><br>
+            <img class="day_icon">
+
+            <div class="day_temp">
+              <span class="max_temp"></span>
+              <span class="min_temp"></span>
+            </div>
+          </div>
+
+          <div class="days" id="day5">
+            <p class="day"></p><br>
+            <img class="day_icon">
+
+            <div class="day_temp">
+              <span class="max_temp"></span>
+              <span class="min_temp"></span>
+            </div>
+          </div>
+
+          <div class="days" id="day6">
+            <p class="day"></p><br>
+            <img class="day_icon">
+
+            <div class="day_temp">
+              <span class="max_temp"></span>
+              <span class="min_temp"></span>
+            </div>
+          </div>
+
+          <div class="days" id="day7">
+            <p class="day"></p><br>
+            <img class="day_icon">
+
+            <div class="day_temp">
+              <span class="max_temp"></span>
+              <span class="min_temp"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="right_side">
+        <div class="hourly_top">
+          <h5>Hourly forecast</h5>
+          <select id="day" class="select_day">
+            <option id="1day">Select</option>
+            <option id="2day">Select</option>
+            <option id="3day">Select</option>
+            <option id="4day">Select</option>
+            <option id="5day">Select</option>
+            <option id="6day">Select</option>
+            <option id="7day">Select</option>
+          </select>
+        </div>
+        <div class="hours">
+          <div id="hour1" class="hour">
+            <img class="hourly_icon">
+            <p class="time"></p>
+            <p class="hourly_temp"></p>
+          </div>
+          <div id="hour2" class="hour">
+            <img class="hourly_icon">
+            <p class="time"></p>
+            <p class="hourly_temp"></p>
+          </div>
+          <div id="hour3" class="hour">
+            <img class="hourly_icon">
+            <p class="time"></p>
+            <p class="hourly_temp"></p>
+          </div>
+          <div id="hour4" class="hour">
+            <img class="hourly_icon">
+            <p class="time"></p>
+            <p class="hourly_temp"></p>
+          </div>
+          <div id="hour5" class="hour">
+            <img class="hourly_icon">
+            <p class="time"></p>
+            <p class="hourly_temp"></p>
+          </div>
+          <div id="hour6" class="hour">
+            <img class="hourly_icon">
+            <p class="time"></p>
+            <p class="hourly_temp"></p>
+          </div>
+          <div id="hour7" class="hour">
+            <img class="hourly_icon">
+            <p class="time"></p>
+            <p class="hourly_temp"></p>
+          </div>
+          <div id="hour8" class="hour">
+            <img class="hourly_icon">
+            <p class="time"></p>
+            <p class="hourly_temp"></p>
+          </div>
+          <div id="hour9" class="hour">
+            <img class="hourly_icon">
+            <p class="time"></p>
+            <p class="hourly_temp"></p>
+          </div>
+          <div id="hour10" class="hour">
+            <img class="hourly_icon">
+            <p class="time"></p>
+            <p class="hourly_temp"></p>
+          </div>
+          <div id="hour11" class="hour">
+            <img class="hourly_icon">
+            <p class="time"></p>
+            <p class="hourly_temp"></p>
+          </div>
+          <div id="hour12" class="hour">
+            <img class="hourly_icon">
+            <p class="time"></p>
+            <p class="hourly_temp"></p>
+          </div>
+          <div id="hour13" class="hour">
+            <img class="hourly_icon">
+            <p class="time"></p>
+            <p class="hourly_temp"></p>
+          </div>
+          <div id="hour14" class="hour">
+            <img class="hourly_icon">
+            <p class="time"></p>
+            <p class="hourly_temp"></p>
+          </div>
+          <div id="hour15" class="hour">
+            <img class="hourly_icon">
+            <p class="time"></p>
+            <p class="hourly_temp"></p>
+          </div>
+          <div id="hour16" class="hour">
+            <img class="hourly_icon">
+            <p class="time"></p>
+            <p class="hourly_temp"></p>
+          </div>
+          <div id="hour17" class="hour">
+            <img class="hourly_icon">
+            <p class="time"></p>
+            <p class="hourly_temp"></p>
+          </div>
+          <div id="hour18" class="hour">
+            <img class="hourly_icon">
+            <p class="time"></p>
+            <p class="hourly_temp"></p>
+          </div>
+          <div id="hour19" class="hour">
+            <img class="hourly_icon">
+            <p class="time"></p>
+            <p class="hourly_temp"></p>
+          </div>
+          <div id="hour20" class="hour">
+            <img class="hourly_icon">
+            <p class="time"></p>
+            <p class="hourly_temp"></p>
+          </div>
+          <div id="hour21" class="hour">
+            <img class="hourly_icon">
+            <p class="time"></p>
+            <p class="hourly_temp"></p>
+          </div>
+          <div id="hour22" class="hour">
+            <img class="hourly_icon">
+            <p class="time"></p>
+            <p class="hourly_temp"></p>
+          </div>
+          <div id="hour23" class="hour">
+            <img class="hourly_icon">
+            <p class="time"></p>
+            <p class="hourly_temp"></p>
+          </div>
+          <div id="hour24" class="hour">
+            <img class="hourly_icon">
+            <p class="time"></p>
+            <p class="hourly_temp"></p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="#">Keerthi Reddy Chigarakula</a>.
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="index.js"></script>
+</body>
+
+</html>
